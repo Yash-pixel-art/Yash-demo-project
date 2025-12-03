@@ -1,6 +1,6 @@
 import './HomePage.css';
 import '../../print.css';
-import MyNavbar from '../../components/Navbar/Navbar';
+import Navbar from '../../components/MyNavbar/Navbar'
 import Header from '../../components/Header/Header';
 import About from '../../components/About/About';
 import Services from '../../components/Services/Services';
