@@ -1,0 +1,85 @@
+.portfolio-skills {
+  background: white;
+  padding: clamp(60px, 8vw, 100px) 0;
+}
+
+.portfolio-skills-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 4vw, 20px);
+}
+
+.portfolio-skills-title {
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: bold;
+  color: #000000;
+  text-align: center;
+  margin: 0 auto clamp(30px, 5vw, 40px) auto;
+}
+
+.portfolio-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: clamp(20px, 4vw, 40px);
+}
+
+.portfolio-skills-card {
+  background: #F7F7F7;
+  border-radius: 16px;
+  padding: clamp(20px, 4vw, 40px) clamp(15px, 3vw, 20px);
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+
+.portfolio-skills-card:hover {
+  transform: translateY(-8px);
+}
+
+.portfolio-skills-image {
+  width: 100%;
+  height: clamp(200px, 25vw, 300px);
+  object-fit: cover;
+  border-radius: 7px;
+  margin: 0 auto 16px auto;
+  display: block;
+}
+
+.portfolio-skills-card-title {
+  font-size: clamp(16px, 2.5vw, 20px);
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+  padding: 8px 0;
+}
+
+@media (max-width: 1024px) {
+  .portfolio-skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .portfolio-skills {
+    padding: 60px 0;
+  }
+  
+  .portfolio-skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .portfolio-skills-card {
+    padding: 24px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-skills-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .portfolio-skills-card {
+    padding: 20px 12px;
+  }
+}

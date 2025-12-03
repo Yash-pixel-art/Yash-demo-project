@@ -1,0 +1,116 @@
+.portfolio-contact {
+  background: #E6EBEE;
+  padding: 100px 0;
+}
+
+.portfolio-contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.portfolio-contact-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #000000;
+  text-align: center;
+  margin: 0 0 20px 0;
+}
+
+.portfolio-contact-subtitle {
+  color: #111111;
+  font-size: 18px;
+  text-align: center;
+  margin: 0 auto 60px auto;
+  max-width: 600px;
+}
+
+.portfolio-contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+
+.portfolio-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  font-size: 18px;
+  color: #111111;
+}
+
+.portfolio-contact-icon {
+  font-size: 24px;
+}
+
+.portfolio-contact-social {
+  display: flex;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.portfolio-contact-social span {
+  font-size: 28px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.portfolio-contact-social span:hover {
+  transform: scale(1.2);
+}
+
+.portfolio-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.portfolio-contact-input,
+.portfolio-contact-textarea {
+  padding: 16px;
+  border: 2px solid #D4D4D4;
+  border-radius: 12px;
+  font-size: 16px;
+  background: white;
+  transition: border-color 0.3s;
+}
+
+.portfolio-contact-input:focus,
+.portfolio-contact-textarea:focus {
+  outline: none;
+  border-color: #284777;
+}
+
+.portfolio-contact-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.portfolio-contact-btn {
+  background: #284777;
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  align-self: flex-start;
+}
+
+.portfolio-contact-btn:hover {
+  background: #1a2f52;
+}
+
+@media (max-width: 768px) {
+  .portfolio-contact-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .portfolio-contact-social {
+    justify-content: center;
+  }
+}

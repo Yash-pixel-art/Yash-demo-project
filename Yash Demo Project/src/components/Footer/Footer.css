@@ -1,0 +1,13 @@
+.portfolio-footer {
+  background: #000C1D;
+  padding: 40px 0;
+}
+
+.portfolio-footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  color: white;
+  font-size: 16px;
+  padding: 0 20px;
+}

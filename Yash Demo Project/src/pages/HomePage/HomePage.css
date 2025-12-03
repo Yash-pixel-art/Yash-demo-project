@@ -1,0 +1,19 @@
+.portfolio-home-page {
+  font-family: 'Inter', 'Poppins', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #000000;
+}
+
+html {
+  scroll-behavior: smooth;
+}

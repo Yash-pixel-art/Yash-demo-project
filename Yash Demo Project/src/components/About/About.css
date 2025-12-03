@@ -1,0 +1,69 @@
+.portfolio-about-section {
+  background: #ffffff;
+  padding: 5rem 0;
+}
+
+.portfolio-about-container {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+
+.portfolio-about-image {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.portfolio-about-blob {
+  width: 24rem;
+  height: 24rem;
+  background: #1e40af;
+  border-radius: 50% 40% 60% 30%;
+}
+
+.portfolio-about-content {
+  width: 50%;
+}
+
+.portfolio-about-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #000;
+}
+
+.portfolio-about-text {
+  color: #1f2937;
+  margin-bottom: 1rem;
+  line-height: 1.625;
+}
+
+.portfolio-signature {
+  font-size: 3.125rem;
+  font-family: cursive;
+  color: #000;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  .portfolio-about-container {
+    flex-direction: column;
+    gap: 2rem;
+    text-align: center;
+  }
+  
+  .portfolio-about-image,
+  .portfolio-about-content {
+    width: 100%;
+  }
+  
+  .portfolio-about-title {
+    font-size: 2rem;
+  }
+  
+  .portfolio-about-blob {
+    width: 20rem;
+    height: 20rem;
+  }
+}

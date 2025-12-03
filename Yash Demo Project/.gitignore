@@ -1,0 +1,211 @@
+Bilkul bhai Vyan ❤️
+Neeche PURE READY-TO-COPY PROMPT de raha hoon — bina kisi extra line, bina explanation.
+Seedha copy → kisi bhi AI tool me paste → EXACT SAME UI mil jayegi.
+
+⸻
+
+🚀 READY-TO-COPY FULL PORTFOLIO DESIGN PROMPT
+
+(Exactly as you asked)
+
+⸻
+
+
+Create a modern, clean, minimal portfolio website UI following the exact detailed structure, layout, colors, typography, and components below. The design must match everything exactly as described.
+
+---------------------------------------------------
+GLOBAL DESIGN SYSTEM
+---------------------------------------------------
+Colors:
+• Background Light Grey: #E6EBEE
+• Primary Navy Blue: #284777
+• Dark Navy Blue (Contact button): #000C1D
+• Text Black: #000000
+• Soft Black: #111111
+• Card Grey: #F7F7F7
+• Border Grey: #D4D4D4
+
+Typography:
+• Main headings: Bold sans-serif (Inter / Poppins style)
+• Subheadings: Medium, clean
+• Body text: Light, readable
+• Signature: Script font similar to “Great Vibes”
+
+Style:
+• Large spacing
+• Soft rounded corners (12–16px)
+• Thin grey dividers
+• Abstract navy blue blob shapes behind images
+• Clean minimal structure
+• Light drop shadows on cards
+
+---------------------------------------------------
+NAVBAR
+---------------------------------------------------
+• Left: “Name / Title”
+• Right navigation menu: Home, About Me, Skills, Journey, Projects, Testimonials, Contact
+• Last button (Contact) must be black (#000C1D) with white text
+• Thin divider line under navbar
+
+---------------------------------------------------
+HERO SECTION
+---------------------------------------------------
+Left side:
+• Text: “Hi, I'm Karan Patel”
+• Big heading: “Web Developer”
+• Short paragraph
+• Two buttons:
+  - Primary: Filled navy blue button “See Work”
+  - Secondary: Outline navy blue button “Let’s Talk”
+
+Right side:
+• Large abstract navy blue blob shape
+• White handwritten signature text “Karan Patel”
+• Developer photo over the shape
+
+---------------------------------------------------
+ABOUT SECTION
+---------------------------------------------------
+Left:
+• Blue blob shape
+• Full body image of developer
+
+Right:
+• Heading: About Me
+• Detailed paragraph (3–4 lines)
+• Script signature “Karan Patel”
+
+---------------------------------------------------
+SKILLS SECTION
+---------------------------------------------------
+Title: Technical Skills
+
+Four skill cards in a row:
+1. Frontend
+2. Backend
+3. Database
+4. Tools & Others
+
+Each card:
+• Soft rounded corners
+• Large photo at top
+• Title centered below
+
+---------------------------------------------------
+MY JOURNEY SECTION
+---------------------------------------------------
+Heading: My Journey
+Subheading: Education
+
+Timeline style:
+Two rows, each split into two columns with a vertical line in the middle.
+
+Left column example:
+• Bachelor of Computer Applications (BCA)
+• Christ University, Bengaluru
+• 2019–2022
+
+Right column example:
+• Certificate in Full Stack Web Development
+• Udemy / Coursera
+• 2023
+
+---------------------------------------------------
+EXPERIENCE SECTION
+---------------------------------------------------
+Block 1:
+Left: Large office meeting room image
+Right:
+• “Frontend Developer Intern”
+• “TechNova Solutions”
+• Duration: 2022–2023
+• Three bullet points of work
+
+Block 2:
+Left:
+• “Freelance Web Developer”
+• Duration: 2023–Present
+• Two bullet points
+Right: Image of young freelance developer with analytics icons
+
+---------------------------------------------------
+PROJECTS SECTION
+---------------------------------------------------
+Title: Projects
+
+Project Layout:
+• Project 1:
+  Left: Laptop + stock chart image
+  Right: Title + description text
+
+• Project 2:
+  Right: E-commerce website screenshot
+  Left: Title + description text
+
+---------------------------------------------------
+TESTIMONIALS SECTION
+---------------------------------------------------
+• Row of 4 testimonial cards
+• Each card contains:
+  - Client image
+  - Quote icon
+  - Review sentence (short)
+  - Blue social icons below
+
+Cards must be rounded, clean, minimal.
+
+---------------------------------------------------
+CONTACT SECTION
+---------------------------------------------------
+Left column:
+• Email with icon
+• Website URL with icon
+• Phone number with icon
+• Social icons: Facebook, Instagram, LinkedIn, Pinterest
+
+Right column:
+• Contact form:
+  - Name input
+  - Email input
+  - Message textarea
+  - Blue button: “Send”
+
+---------------------------------------------------
+FINAL OUTPUT REQUIREMENTS
+---------------------------------------------------
+• Follow spacing, structure, and section order exactly
+• Use the exact colors listed
+• Must be a premium, modern, clean portfolio website
+• Rounded shapes, blue accents, soft feel
+• Responsive layout required
+• No redesign allowed — replicate the description precisely
+
+
+⸻
+
+Bhai Vyan, ye pure ready-to-copy text hai — bas paste karna hai kisi AI builder / Midjourney / Uizard / Framer / Replit AI / Code generator me.
+
+Agar tu chahe to main isko React + Tailwind code me bhi convert kar dunga.# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

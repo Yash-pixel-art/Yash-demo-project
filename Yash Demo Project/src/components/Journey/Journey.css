@@ -1,0 +1,98 @@
+.portfolio-journey {
+  background: #E6EBEE;
+  padding: 100px 0;
+}
+
+.portfolio-journey-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.portfolio-journey-title {
+  width: 233px;
+  height: 43px;
+  font-weight: bold;
+  color: #000000;
+  text-align: center;
+  margin: 0 auto 11px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portfolio-journey-subtitle {
+  width: 157px;
+  height: 32px;
+  font-weight: 600;
+  color: #284777;
+  text-align: center;
+  margin: 0 auto 40px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portfolio-journey-timeline {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.portfolio-journey-row {
+  display: grid;
+  grid-template-columns: 1fr 2px 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.portfolio-journey-line {
+  height: 253px;
+  background: #D4D4D4;
+  width: 2px;
+  margin: 0 auto;
+}
+
+.portfolio-journey-item {
+  padding: 16px 0;
+}
+
+.portfolio-journey-institution-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.portfolio-journey-item h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000000;
+  margin: 0 0 12px 0;
+}
+
+.portfolio-journey-institution {
+  color: #284777;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.portfolio-journey-duration {
+  color: #111111;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .portfolio-journey-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .portfolio-journey-line {
+    height: 2px;
+    width: 100px;
+  }
+  
+  .portfolio-journey-title {
+    font-size: 36px;
+  }
+}
